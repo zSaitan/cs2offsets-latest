@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-02-24 16:53:31.331082100 UTC
+// 2026-02-26 17:32:02.326197300 UTC
 
 namespace CS2Dumper.Schemas {
     // Module: engine2.dll
